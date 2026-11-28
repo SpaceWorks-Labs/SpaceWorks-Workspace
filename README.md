@@ -197,7 +197,7 @@ identities, export, the SDK, keychain storage and secret scanning.
 ## Design system
 
 The look comes from the [Space Works Design System](https://github.com/SpaceWorks-Labs/SpaceWorks-Design-System)
-(0.12.0, browse it at [spaceworks-labs.github.io/SpaceWorks-Design-System](https://spaceworks-labs.github.io/SpaceWorks-Design-System/)),
+(0.12.0, browse it at [system.spaceworkslabs.tech](https://system.spaceworkslabs.tech/)),
 included as the shallow git submodule `design-kit/`. `npm run tokens:sync`
 regenerates the palette (colour, chart and loader tokens), motion tokens, the
 box-open loader, the theme reveal and the token fixture from it; the generated
